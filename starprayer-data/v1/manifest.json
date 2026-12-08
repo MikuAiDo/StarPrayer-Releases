@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "version": "2026.11.22.2",
-  "min_app_version": "0.9.19",
-  "size": 46456,
-  "sha256": "98483a1d3035252624c9c6b2ae4aee7c20763c4cb12c9377eaa6470eda0b38fa",
-  "notes": "补齐木棉球和风妖精的糖果名称及图标、薰香名称、睡姿关联和进化关系。"
+  "version": "2026.12.8.1",
+  "min_app_version": "0.9.26",
+  "size": 75324,
+  "sha256": "af7c981d4b8d261fcd23a209f06bf8c542edf7ee38915a209d0051298a4f478f",
+  "notes": "合并现行桌面资料与现行云端资料快照，供两端共用。"
 }
