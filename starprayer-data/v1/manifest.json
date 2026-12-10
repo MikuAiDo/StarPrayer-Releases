@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "version": "2026.12.8.1",
+  "version": "2026.12.10.1",
   "min_app_version": "0.9.26",
-  "size": 75324,
-  "sha256": "af7c981d4b8d261fcd23a209f06bf8c542edf7ee38915a209d0051298a4f478f",
-  "notes": "合并现行桌面资料与现行云端资料快照，供两端共用。"
+  "size": 75339,
+  "sha256": "ac2d0418b3fc869dabb53873d4358a2176f33f8ff1fc65cee1be952f49579b27",
+  "notes": "补齐木棉球、伊布及卡蒂狗专属主技能种子的云端名称。"
 }
